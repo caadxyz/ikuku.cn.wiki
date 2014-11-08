@@ -1,1 +1,2 @@
-Welcome to the doc-ikuku wiki.
+**ikuku.cn使用手册**
+
