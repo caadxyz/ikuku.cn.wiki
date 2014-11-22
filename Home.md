@@ -1,1 +1,1 @@
-Welcome to the ikuku.cn wiki!
+Welcome to the ikuku.cn [wiki](code test)!
