@@ -11,7 +11,7 @@
 ----
 
 
-ikuku社区的项目 
+[ikuku社区的项目](wiki/projects) 
 
 1. 百年华人建筑库-人物专辑
 3. ikuku评论及观察员专栏
