@@ -1,16 +1,21 @@
+studio.ikuku.cn是建立在ikuku.cn平台上的研究机构
+
 **基金**  
 -----
-学术机构
-规划部门
-民间团体
+1.学术机构  
+1.规划部门  
+1.民间团体  
 
 **项目**
 -----  
 
 
+
+
 **如何成为studio.ikuku.cn的成员？** 
 ----- 
 
-
+需要向已有的成员提出申请。
+目前已有成员见： https://github.com/caadxyz/ikuku.cn/network/members
 
  
