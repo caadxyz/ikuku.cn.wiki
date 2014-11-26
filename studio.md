@@ -51,7 +51,7 @@ An annual workshop with a variety of practical sessions.
 **workshop**
 ------
 
-***seminar**
+**seminar**
 
 -----  
 
