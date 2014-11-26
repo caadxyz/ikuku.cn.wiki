@@ -2,12 +2,12 @@ studio.ikuku.cn是建立在ikuku.cn平台上的研究机构
 
 **什么是studio.ikuku.cn**
 --------
-studio.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban-solutions and related professions. studio.ikuku.cn was founded in 2015.1.1.
+studio.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. studio.ikuku.cn was founded in 2015.1.1.
 
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet+urban-solutions**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
+The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
@@ -42,7 +42,7 @@ There are many advantages to being a member of eCAADe that include:
 -----  
 
 90年代建筑群体观察
-
+[Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
 
 
 **workshop**
