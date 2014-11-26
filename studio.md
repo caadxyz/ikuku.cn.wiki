@@ -44,9 +44,6 @@ An annual workshop with a variety of practical sessions.
 90年代建筑群体观察
 
 
-**已经完成的studio.ikuku.cn项目列表**
------  
-
 
 **workshop**
 ------
