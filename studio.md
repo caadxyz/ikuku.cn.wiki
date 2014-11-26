@@ -7,7 +7,7 @@ studio.ikuku.cn is a non-profit making association of institutions and individua
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of *internet+urban-design*. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
+The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet+urban-design**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
