@@ -20,9 +20,13 @@ studio.ikuku.cn also runs a Listserver for general communication and information
 There are many advantages to being a member of eCAADe that include:
 
 1.Access to the comprehense archive of research papers on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
+
 2.Communication and interchange of ideas at an International level, with those working in the same area of research and education.  
+
 3.The facility to form interest groups to work on collaborative projects and bid proposals.  
+
 4.An annual conference with a rich mix of papers.  
+
 5.An annual workshop with a variety of practical sessions.  
 
 
