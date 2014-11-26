@@ -51,9 +51,10 @@ An annual workshop with a variety of practical sessions.
 **workshop**
 ------
 
-**seminar**
 
------  
+**seminar**
+------
+
 
 
 *inspired by http://www.ecaade.org/
