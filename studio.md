@@ -45,6 +45,11 @@ There are many advantages to being a member of eCAADe that include:
 3.民间团体  
 
 
+**studio.ikuku.cn已经与哪些研究机构一起合作过？**  
+-----
+1.学术机构   
+2.民间团体  
+
 **正在进行中的studio.ikuku.cn项目列表**
 -----  
 
