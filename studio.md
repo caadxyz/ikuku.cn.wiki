@@ -3,7 +3,9 @@ studio.ikuku.cn是建立在ikuku.cn平台上的研究机构
 **什么是studio.ikuku.cn**
 --------
 studio.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. 
---------
+
+ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑师、规划师、城市研究者等相关专业人士发起，旨在通过搭建一个基于网络技术来共享和传播知识与见解的研究平台，针对当下中国的城市化进程中的问题进行主动性反思和预见性研究，并通过组织跨学科、多领域的论证，准确地提出问题，全面地分析问题，和系统化地提出解决方案，借此推动全社会关于建筑与城市的讨论。
+
 1.集体的知识网络 
 2.跨学科和专业的研究
 3.预测和解决城市化中的问题  
