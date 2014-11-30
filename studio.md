@@ -22,7 +22,7 @@ studio.ikuku.cn was founded in 2015.1.1.
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
+The organisation has aperiodic seminars and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
@@ -38,7 +38,7 @@ There are many advantages to being a member of studio.ikuku.cn that include:
 
 3.The facility to form interest groups to work on collaborative projects and bid proposals.  
 
-4.An annual conference with a rich mix of papers.  
+4.Aperiodic seminars with a rich mix of papers.  
 
 5.An annual workshop with a variety of practical sessions.  
 
