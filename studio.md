@@ -71,11 +71,11 @@ There are many advantages to being a member of studio.ikuku.cn that include:
 [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
 
 
-**workshop**
+**[workshop](studio-workshop)**
 ------
 
 
-**seminar**
+**[seminar](studio-seminar)**
 ------
 
 
