@@ -22,7 +22,7 @@ studio.ikuku.cn was founded in 2015.1.1.
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has aperiodic [seminars](studio-seminar) and an annual [workshop](studio-workshop). The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
+The organisation has aperiodic [seminars](studio-seminar) and an annual [workshop](studio-workshop). The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](studio-project), ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 

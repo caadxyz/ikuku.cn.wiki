@@ -1,1 +1,1 @@
-seminar schedule
+研讨会时间表/seminar schedule
