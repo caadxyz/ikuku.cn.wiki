@@ -22,7 +22,7 @@ studio.ikuku.cn was founded in 2015.1.1.
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has aperiodic [seminars](studio-seminar) and an annual [workshop](studio-workshop). The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](studio-project), ideas, information and personnel between member organisations.
+The organisation has aperiodic [seminars](studio-seminar) and an annual [workshop](studio-workshop). The organisation initiated and manages the very successful database archive of research [publications](studio-paper) in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](studio-project), ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
@@ -32,15 +32,15 @@ studio.ikuku.cn also runs a Listserver for general communication and information
 
 There are many advantages to being a member of studio.ikuku.cn that include:
 
-1.Access to the comprehense archive of research papers on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
+1.Access to the comprehense archive of research [papers](studio-paper) on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
 
 2.Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
 
-3.The facility to form interest groups to work on collaborative projects and bid proposals.  
+3.The facility to form interest groups to work on collaborative [projects](studio-project) and bid proposals.  
 
-4.Aperiodic seminars with a rich mix of papers.  
+4.Aperiodic [seminars](studio-seminar) with a rich mix of papers.  
 
-5.An annual workshop with a variety of practical sessions.  
+5.An annual [workshop](studio-workshop) with a variety of practical sessions.  
 
 
 **如何成为studio.ikuku.cn的成员？** 
