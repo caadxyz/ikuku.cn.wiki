@@ -14,7 +14,7 @@ ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑
 
 **IDENTITY**
 * 集体的知识网络 （wikipedia for architecture and urban research）
-* 跨学科和专业地研究城市和建筑（社会学、心理学、人类学、经济学、地理学 etc）
+* 跨学科和专业地研究城市和建筑（社会学、心理学、人类学、经济学、地理学、计算机科学 etc）
 * 预测和解决城市化中的问题  （人、资本、空间、生活）
 
 studio.ikuku.cn was founded in 2015.1.1.
@@ -22,7 +22,7 @@ studio.ikuku.cn was founded in 2015.1.1.
 **studio.ikuku.cn在做什么？**
 --------
 
-The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
+The organisation has an annual conference and an annual workshop. The organisation initiated and manages the very successful database archive of research publications in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
@@ -30,11 +30,11 @@ studio.ikuku.cn also runs a Listserver for general communication and information
 **为什么我要加入studio.ikuku.cn**
 --------
 
-There are many advantages to being a member of eCAADe that include:
+There are many advantages to being a member of studio.ikuku.cn that include:
 
 1.Access to the comprehense archive of research papers on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
 
-2.Communication and interchange of ideas at an International level, with those working in the same area of research and education.  
+2.Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
 
 3.The facility to form interest groups to work on collaborative projects and bid proposals.  
 
@@ -66,7 +66,7 @@ There are many advantages to being a member of eCAADe that include:
 **正在进行中的studio.ikuku.cn项目列表**
 -----  
 
-90年代建筑群体观察
+[90年代建筑群体观察](90s)
 
 [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
 
