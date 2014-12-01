@@ -32,15 +32,15 @@ studio.ikuku.cn also runs a Listserver for general communication and information
 
 There are many advantages to being a member of studio.ikuku.cn that include:
 
-1.Access to the comprehense archive of research [papers](studio-paper) on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
+* Access to the comprehense archive of research [papers](studio-paper) on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
 
-2.Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
+* Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
 
-3.The facility to form interest groups to work on collaborative [projects](studio-project) and bid proposals.  
+* The facility to form interest groups to work on collaborative [projects](studio-project) and bid proposals.  
 
-4.Aperiodic [seminars](studio-seminar) with a rich mix of papers.  
+* Aperiodic [seminars](studio-seminar) with a rich mix of papers.  
 
-5.An annual [workshop](studio-workshop) with a variety of practical sessions.  
+* An annual [workshop](studio-workshop) with a variety of practical sessions.  
 
 
 **如何成为studio.ikuku.cn的成员？** 
