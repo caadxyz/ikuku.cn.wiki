@@ -22,6 +22,7 @@ moving-image在做什么？
 
 [ikuku学院](https://github.com/caadxyz/ikuku.cn/wiki/academy)
 
-已有团队及成员情况  
+团队
+------  
 北京交通大学建筑与艺术学院数字媒体研究室  樊丽娜
 ikuku.cn 马海东  
