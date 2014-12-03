@@ -75,5 +75,5 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 
 
 
-*inspired by http://www.ecaade.org/
+
  
