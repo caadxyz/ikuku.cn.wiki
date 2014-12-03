@@ -70,7 +70,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 
 [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
 
-[moving-image](moving-image)
+[移动影像(moving-image)](moving-image)
 
 
 
