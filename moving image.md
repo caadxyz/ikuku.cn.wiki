@@ -17,6 +17,10 @@ moving-image在做什么？
 * 第一步：ikuku专栏(移动影像)
 * 第二步：moving-image.ikuku.cn
 
+得到的支持有哪些？
+--------
+
+[ikuku学院](https://github.com/caadxyz/ikuku.cn/wiki/academy)
 
 已有团队及成员情况  
 北京交通大学建筑与艺术学院数字媒体研究室  樊丽娜
