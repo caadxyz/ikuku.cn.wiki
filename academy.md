@@ -1,8 +1,8 @@
-studio.ikuku.cn是建立在ikuku.cn平台上的研究机构
+academy.ikuku.cn是建立在ikuku.cn平台上的研究机构
 
-**什么是studio.ikuku.cn**
+**什么是academy.ikuku.cn**
 --------
-studio.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. 
+academy.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. 
 
 ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑师、规划师、城市研究者等相关专业人士发起，旨在通过搭建一个基于网络技术来共享和传播知识与见解的研究平台，针对当下中国的城市化进程中的问题进行主动性反思和预见性研究，并通过组织跨学科、多领域的论证，准确地提出问题，全面地分析问题，和系统化地提出解决方案，借此推动全社会关于建筑与城市的讨论。
 
@@ -17,33 +17,33 @@ ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑
 * 跨学科和专业地研究城市和建筑（社会学、心理学、人类学、经济学、地理学、计算机科学 etc）
 * 预测和解决城市化中的问题  （人、资本、空间、生活）
 
-studio.ikuku.cn was founded in 2015.1.1.
+academy.ikuku.cn was founded in 2015.1.1.
 
-**studio.ikuku.cn在做什么？**
+**academy.ikuku.cn在做什么？**
 --------
 
-The organisation has aperiodic [seminars](studio-seminar) and an annual [workshop](studio-workshop). The organisation initiated and manages the very successful database archive of research [publications](studio-paper) in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](studio-project), ideas, information and personnel between member organisations.
+The organisation has aperiodic [seminars](academy-seminar) and an annual [workshop](academy-workshop). The organisation initiated and manages the very successful database archive of research [publications](academy-paper) in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](academy-project), ideas, information and personnel between member organisations.
 
 studio.ikuku.cn also runs a Listserver for general communication and information interchange.
 
 
-**为什么我要加入studio.ikuku.cn**
+**为什么我要加入academy.ikuku.cn**
 --------
 
-There are many advantages to being a member of studio.ikuku.cn that include:
+There are many advantages to being a member of academy.ikuku.cn that include:
 
 * Access to the comprehense archive of research [papers](studio-paper) on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
 
 * Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
 
-* The facility to form interest groups to work on collaborative [projects](studio-project) and bid proposals.  
+* The facility to form interest groups to work on collaborative [projects](academy-project) and bid proposals.  
 
-* Aperiodic [seminars](studio-seminar) with a rich mix of papers.  
+* Aperiodic [seminars](academy-seminar) with a rich mix of papers.  
 
-* An annual [workshop](studio-workshop) with a variety of practical sessions.  
+* An annual [workshop](academy-workshop) with a variety of practical sessions.  
 
 
-**如何成为studio.ikuku.cn的成员？** 
+**如何成为academy.ikuku.cn的成员？** 
 ----- 
 
 需要向已有的成员提出申请。
@@ -51,19 +51,19 @@ There are many advantages to being a member of studio.ikuku.cn that include:
 目前已有成员见： https://github.com/caadxyz/ikuku.cn/network/members
 
 
-**studio.ikuku.cn已经得到哪些基金的支持？**  
+**academy.ikuku.cn已经得到哪些基金的支持？**  
 -----
 1.学术机构  
 2.规划部门  
 3.民间团体  
 
 
-**studio.ikuku.cn已经与哪些研究机构一起合作过？**  
+**academy.ikuku.cn已经与哪些研究机构一起合作过？**  
 -----
 1.学术机构   
 2.民间团体  
 
-**正在进行中的studio.ikuku.cn项目列表**
+**正在进行中的academy.ikuku.cn项目列表**
 -----  
 
 [90年代建筑群体观察](90s)
