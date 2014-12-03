@@ -9,9 +9,6 @@ moving-image在做什么？
 * 输出观点  
 * 用户参与影像创作过程
 
-加入moving-image能获得什么？
---------
-aaaaaāaaa
 
 
 表现形式
