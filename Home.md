@@ -15,11 +15,9 @@
 
 1. 百年华人建筑库-人物专辑
 3. ikuku评论及观察员专栏
-4. [ikuku研究室](wiki/studio)
-5. [移动影像](wiki/moving-image) 
-6. [学生社区](wiki/student) 
-7. 建筑地图
-8. 建筑问答
+4. [ikuku学院](wiki/academy)
+5. 建筑地图
+6. 建筑问答
 
 -----
 
