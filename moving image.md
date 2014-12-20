@@ -1,5 +1,8 @@
 moving-image 是什么？   
-可参考网站：（http://www.movingimage.us/）（www.onedotzero.com）  
+可参考网站：
+
+http://www.movingimage.us
+www.onedotzero.com  
 “Moving Image focuses on video art, experimental film, and time-based installations and sculptures.”
 （准确的定义还需要再推敲。）   
 简单概括，移动影像是以动态图像，图形等不拘泥表现手段的艺术方式，形成可观看的视频艺术。   
