@@ -1,0 +1,79 @@
+academy.ikuku.cn是建立在ikuku.cn平台上的研究机构
+
+**什么是academy.ikuku.cn**
+--------
+academy.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. 
+
+ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑师、规划师、城市研究者等相关专业人士发起，旨在通过搭建一个基于网络技术来共享和传播知识与见解的研究平台，针对当下中国的城市化进程中的问题进行主动性反思和预见性研究，并通过组织跨学科、多领域的论证，准确地提出问题，全面地分析问题，和系统化地提出解决方案，借此推动全社会关于建筑与城市的讨论。
+
+**TARGET**
+* for all: 知识分享平台
+* by professionals: 专业研究平台
+* as think-tank: 学术智囊平台
+* to society: 跨学科合作平台
+
+**IDENTITY**
+* 集体的知识网络 （wikipedia for architecture and urban research）
+* 跨学科和专业地研究城市和建筑（社会学、心理学、人类学、经济学、地理学、计算机科学 etc）
+* 预测和解决城市化中的问题  （人、资本、空间、生活）
+
+academy.ikuku.cn was founded in 2015.1.1.
+
+**academy.ikuku.cn在做什么？**
+--------
+
+The organisation has aperiodic [seminars](academy-seminar) and an annual [workshop](academy-workshop). The organisation initiated and manages the very successful database archive of research [publications](academy-paper) in the field of **internet + urban strategy（互联网+城市策略）**. This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](academy-project), ideas, information and personnel between member organisations.
+
+academy.ikuku.cn also runs a Listserver for general communication and information interchange.
+
+
+**为什么我要加入academy.ikuku.cn**
+--------
+
+There are many advantages to being a member of academy.ikuku.cn that include:
+
+* Access to the comprehense archive of research [papers](studio-paper) on studio.ikuku.cn, that is regularly updated and refreshed with new papers etc.  
+
+* Communication and interchange of ideas at **a global level** as well as **a local level**, with those working in the same area of research and education.  
+
+* The facility to form interest groups to work on collaborative [projects](academy-project) and bid proposals.  
+
+* Aperiodic [seminars](academy-seminar) with a rich mix of papers.  
+
+* An annual [workshop](academy-workshop) with a variety of practical sessions.  
+
+
+**如何成为academy.ikuku.cn的成员？** 
+----- 
+
+需要向已有的成员提出申请。
+
+目前已有成员见： https://github.com/caadxyz/ikuku.cn/network/members
+
+
+**academy.ikuku.cn已经得到哪些基金的支持？**  
+-----
+1.学术机构  
+2.规划部门  
+3.民间团体  
+
+
+**academy.ikuku.cn已经与哪些研究机构一起合作过？**  
+-----
+1.学术机构   
+2.民间团体  
+
+**正在进行中的academy.ikuku.cn项目列表**
+-----  
+
+* [90年代建筑群体观察](90s)
+* [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
+* [移动影像(moving-image)](moving-image)
+
+
+
+
+
+
+
+ 
