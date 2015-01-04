@@ -13,7 +13,7 @@
 
 [ikuku社区的项目](wiki/projects) 
 
-1. 百年华人建筑库-人物专辑
+1. [百年华人建筑库-人物专辑](wiki/100)
 3. ikuku评论及观察员专栏
 4. [ikuku学院](wiki/academy)
 5. [移动影像](wiki/moving-image)  
