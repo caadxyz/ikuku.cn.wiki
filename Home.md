@@ -18,8 +18,9 @@
 4. [ikuku学院](wiki/academy)
 5. [移动影像](wiki/moving-image)  
 6. [学生社区](wiki/student) 
-7. 建筑地图
-8. 建筑问答
+7. [礼士乐道](wiki/lsld)  
+8. 建筑地图
+9. 建筑问答
 
 -----
 
