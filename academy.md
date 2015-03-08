@@ -10,7 +10,7 @@ ikuku研究室是一个跨学科和非盈利的城市研究组织。它由建筑
 
 
 **TARGET**
-* for all: 知识分享平台
+* for all: 知识分享平台(媒体属性)
 * by professionals: 专业研究平台
 * as think-tank: 学术智囊平台
 * to society: 跨学科合作平台
@@ -81,7 +81,14 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 **academy.ikuku.cn已经与哪些研究机构一起合作过？**  
 -----
 1.学术机构   
-2.民间团体  
+2.民间团体 
+
+
+**to do list**
+--------
+1. booklet
+2. team built
+ 
 
 **正在进行中的academy.ikuku.cn项目列表**
 -----  
