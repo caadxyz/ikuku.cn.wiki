@@ -99,7 +99,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 * [移动影像(moving-image)](moving-image)
 * [百年华人建筑库](100)
 * [礼士乐道](lsld)
-* BIM & CAAD
+* [BIM & CAAD](https://github.com/caadxyz/bim)
 
 
 
