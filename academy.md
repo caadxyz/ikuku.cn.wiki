@@ -110,6 +110,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 3.  与各地教育部门、民政部门建立良好的合作关系。  
 
 
+**2015年的目标：30个项目**   
  
 
 **正在进行中的academy.ikuku.cn项目列表**
