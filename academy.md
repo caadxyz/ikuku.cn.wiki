@@ -38,7 +38,7 @@ academy.ikuku.cn also runs a Listserver for general communication and informatio
 **academy.ikuku.cn未来可能做什么？**
 --------
 
-an annual [workshop](academy-workshop) + [conference]().
+an annual [workshop](academy-workshop) + [conference]() + [public events]().
 
 archive of research [publications](academy-paper) + [exhibition]() in the field of **internet + urban strategy（互联网+城市策略）**.
 
