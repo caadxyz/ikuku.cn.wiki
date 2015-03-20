@@ -124,6 +124,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 * [礼士乐道](lsld)
 * [BIM & CAAD](https://github.com/caadxyz/bim)
 * [eth caad alumni](ethcaad)
+* [体验民宿](hostel)
 
 
 
