@@ -1,4 +1,4 @@
-academy.ikuku.cn是建立在ikuku.cn平台上的研究机构
+academy.ikuku.cn是建立在ikuku.cn平台上的开放性（open）研究机构
 
 **什么是academy.ikuku.cn**
 --------
