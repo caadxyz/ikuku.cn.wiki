@@ -121,10 +121,8 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 * [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
 * [移动影像(moving-image)](moving-image)
 * [百年华人建筑库](100)
-* [礼士乐道](lsld)
 * [BIM & CAAD](https://github.com/caadxyz/bim)
 * [eth caad alumni](ethcaad)
-* [体验民宿](hostel)
 
 
 
