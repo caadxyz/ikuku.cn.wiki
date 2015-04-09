@@ -3,4 +3,4 @@ ikuku studio
 [dotgeek cafe](http://www.ikuku.cn/person/renwu-duoxianggongzuoshi-hehuoren)
 
 
-如何规范的写任务书?
+互联网时代的建筑策划该怎么做?
