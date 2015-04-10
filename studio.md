@@ -11,5 +11,5 @@ DotGeek，不只是一家咖啡馆。在不同领域中最专注和追求极致�
 2. [DotGeek咖啡馆是怎样一夜募资超千万的？](http://tech2ipo.com/71250)  
 
 
-2. servers  
+**servers**    
 互联网时代的建筑策划该怎么做?
