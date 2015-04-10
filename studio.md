@@ -1,8 +1,11 @@
 **cloud studio**
 --------
 
-1. projects  
-[dotgeek cafe](http://www.ikuku.cn/person/renwu-duoxianggongzuoshi-hehuoren)
+**projects**  
+
+极客咖啡/dotgeek cafe  
+1. [多相工作室](http://www.ikuku.cn/person/renwu-duoxianggongzuoshi-hehuoren)  
+2. [DotGeek咖啡馆是怎样一夜募资超千万的？](http://tech2ipo.com/71250)  
 
 
 2. servers  
