@@ -1,4 +1,4 @@
-**cloud studio**
+**Cloud Studio**
 --------
 
 **projects**  
