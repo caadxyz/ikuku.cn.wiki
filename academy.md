@@ -152,6 +152,7 @@ A：ikuku学院是公益机构，成员都是志愿参与，原则上没有工�
 * [百年华人建筑库](100)
 * [BIM & CAAD](https://github.com/caadxyz/bim)
 * [eth caad alumni](ethcaad)
+* [乡村建设](vallage)
 
 
 
