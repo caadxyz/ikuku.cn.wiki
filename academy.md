@@ -148,7 +148,7 @@ A：ikuku学院是公益机构，成员都是志愿参与，原则上没有工�
 
 * [90年代建筑群体观察](90s)
 * [Simulation Algorithm of Macro Thinking & Micro action](http://www.academia.edu/1990355/Macro_Thinking_and_Micro_action)
-* [移动影像(moving-image)](moving-image)
+* [工作室](workshop)
 * [百年华人建筑库](100)
 * [BIM & CAAD](https://github.com/caadxyz/bim)
 * [eth caad alumni](ethcaad)
