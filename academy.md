@@ -153,6 +153,7 @@ A：ikuku学院是公益机构，成员都是志愿参与，原则上没有工�
 * [BIM & CAAD](https://github.com/caadxyz/bim)
 * [eth caad alumni](ethcaad)
 * [乡村工具包](vallage)
+* [de talk](detalk)
 
 
 
