@@ -17,7 +17,7 @@ yucam
 interns
 --------
 
-[晁酷酷](http://www.ikuku.cn/name/9551)   
+[晁酷酷](http://www.ikuku.cn/name/9551)   
 
-[万林潇谊](http://www.ikuku.cn/name/9549)  
+[万林潇谊](http://www.ikuku.cn/name/9549)  
 
