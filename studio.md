@@ -11,7 +11,8 @@
 DotGeek，不只是一家咖啡馆。在不同领域中最专注和追求极致的那群人会在DotGeek产生化学反应，甚至发生核聚变。先进的技术将虚拟空间与现实世界连接在一起时， 某种灵感、一项技术、对行业格局的认知、对科技趋势的嗅觉，都会从这里茁壮，成长为具有革命性意义的产品。  
 
 1. [多相工作室](http://www.ikuku.cn/person/renwu-duoxianggongzuoshi-hehuoren)  
-2. [DotGeek咖啡馆是怎样一夜募资超千万的？](http://tech2ipo.com/71250)  
+2. [DotGeek咖啡馆是怎样一夜募资超千万的？](http://tech2ipo.com/71250) 
+3. 项目经理：马海东   
 
 ------------
 
