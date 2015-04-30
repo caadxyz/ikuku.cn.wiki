@@ -70,7 +70,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 
 需要向已有的成员提出申请。
 
-目前已有成员见： https://github.com/caadxyz/ikuku.cn/network/members
+目前已有成员见：[成员列表](people)
 
 
 **academy.ikuku.cn已经得到哪些基金的支持？**  
