@@ -1,4 +1,4 @@
-academy.ikuku.cn是建立在ikuku.cn平台上的开放性（open）研究机构
+academy.ikuku.cn是建立在ikuku.cn平台上的开放性（open）研究机构，期望得到公益基金的支持，形成良性循环。
 
 **什么是academy.ikuku.cn**
 --------
@@ -6,16 +6,16 @@ academy.ikuku.cn是建立在ikuku.cn平台上的开放性（open）研究机构
 
 academy.ikuku.cn is a non-profit making association of institutions and individuals with a common interest in promoting good practice and sharing information in relation to the use of internet in research and education in urban strategy and related professions. 
 
-ikuku学院是一个跨学科和非盈利的城市研究组织。它由建筑实践的参与者，IT工程师及相关其他专业人士发起，旨在通过搭建一个基于网络技术来共享和传播知识与见解的研究平台，针对当下中国的城市化进程中的问题进行主动性反思和预见性研究，并通过组织跨学科、多领域的论证，准确地提出问题，全面地分析问题，和系统化地提出解决方案，借此推动全社会关于建筑与城市的讨论。
+ikuku学院是一个跨学科和非盈利的城市研究组织。它由建筑实践的参与者，IT工程师及相关其他专业人士发起，旨在通过搭建一个基于网络技术来共享和传播知识与见解的研究平台，针对当下中国的城镇化进程中的问题进行主动性反思和预见性研究，并通过组织跨学科、多领域的论证，准确地提出问题，全面地分析问题，和系统化地提出解决方案，借此推动全社会关于建筑与城市的讨论。
 
 领域包括媒体、社会学、科技、时尚、策展、出版和图形设计等其研究范围与ikuku.cn上的建筑实践相辅相成。
 
 
 **TARGET**
-* for all: 知识分享平台(媒体属性)
-* by professionals: 专业研究平台
-* as think-tank: 学术智囊平台
-* to society: 跨学科合作平台
+* for all: 知识分享(媒体属性)
+* by professionals: 专业研究
+* as think-tank: 学术智囊（库）
+* to society: 跨学科+大众
 
 **IDENTITY**
 * 集体的知识网络 （wikipedia for architecture and urban research）
@@ -30,9 +30,9 @@ Aacademy.ikuku.cn was founded in 2015.1.1.
 --------
 
 
-The organisation has aperiodic [seminars](academy-seminar) + [workshop]() onand  The organisation initiated and manages the very successful database  This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](academy-project), ideas, information and personnel between member organisations.
+The organisation has aperiodic [seminars](academy-seminar) + [workshop]().  The organisation initiated and manages the very successful database  This is a very valuable resource for researchers, educators and others in the field. The organisation also fosters and promotes the interchange of [projects](academy-project), ideas, information and personnel between member organisations.
 
-academy.ikuku.cn also runs a Listserver for general communication and information interchange.
+academy.ikuku.cn also runs a List server for general communication and information interchange.
 
 
 
@@ -89,7 +89,7 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 **to do list**
 --------
 1. booklet
-2. team built
+2. [team built](people)
 
 
 **实习机会**
