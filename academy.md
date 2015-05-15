@@ -86,6 +86,11 @@ There are many advantages to being a member of academy.ikuku.cn that include:
 2.民间团体 
 
 
+**资金来源**
+
+1.众筹  
+追梦网  众筹网  腾讯公益   
+
 **to do list**
 --------
 1. booklet
