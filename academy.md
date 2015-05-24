@@ -1,3 +1,7 @@
+项目已经移到： https://github.com/caadxyz/ikuku.cn  主代码区，编辑可以参考gitbook www.gitbook.com 或者咨询管理员。
+
+----------
+
 academy.ikuku.cn是建立在ikuku.cn平台上的开放性（open）研究机构，期望得到公益基金的支持，形成良性循环。
 
 **什么是academy.ikuku.cn**
